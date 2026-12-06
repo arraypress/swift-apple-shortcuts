@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/arraypress/swift-cli-kit.git",
       "state" : {
-        "revision" : "20943d8ae76e11316aebbf15220f823f7e4774c7",
-        "version" : "0.20.0"
+        "revision" : "ace3aca90392e803547ac9faec9171ccc94b53bb",
+        "version" : "0.24.0"
       }
     },
     {
