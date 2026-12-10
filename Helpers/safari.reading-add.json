@@ -1,6 +1,6 @@
 {
-  "id": "browse.reading-add",
-  "tool": "browse",
+  "id": "safari.reading-add",
+  "tool": "safari",
   "title": "Add to Reading List",
   "description": "Adds a web page to Safari's Reading List.",
   "version": 1,
@@ -17,7 +17,7 @@
   ],
   "output": {
     "type": "none",
-    "description": "browse reads Safari's Bookmarks.plist back"
+    "description": "safari reads Safari's Bookmarks.plist back"
   },
   "steps": [
     {
@@ -59,6 +59,6 @@
     }
   ],
   "notes": [],
-  "replaces": [],
-  "install": "browse doctor --install"
+  "replaces": ["browse · Add to Reading List"],
+  "install": "safari doctor --install"
 }

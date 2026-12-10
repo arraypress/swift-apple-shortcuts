@@ -47,7 +47,7 @@ public enum HelperPalette {
     public static let toolColors: [String: String] = [
         "agenda": "red",
         "ask": "purple",
-        "browse": "light-blue",
+        "safari": "light-blue",
         "mac": "teal",
         "memos": "orange",
         "notes": "yellow",
